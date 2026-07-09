@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PZ Logistics — Always on the go</title>
+<meta name="description" content="Book road freight, express delivery and warehousing with PZ Logistics. Get a tracking number in seconds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">
+      <img src="assets/logo.jpg" alt="PZ Logistics" class="nav-logo">
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#track">Track your order</a>
+    </nav>
+    <a href="#book" class="btn btn-primary nav-cta">Place order</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-stripes" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">Dispatch · Express · Waybills</p>
+    <h1 class="hero-title">PZ LOGISTICS <br>Always on the go.</h1>
+    <p class="hero-sub">PZ Logistics gets your package from door to door with a manifest you fill in three minutes and a tracking number the second you hit send.</p>
+    <div class="hero-actions">
+      <a href="#book" class="btn btn-primary">Place your order</a>
+      <a href="#how" class="btn btn-ghost">See how it works</a>
+    </div>
+    <div class="hero-stats">
+      <div><span class="stat-num">24/7</span><span class="stat-label">Dispatch desk</span></div>
+      <div><span class="stat-num">98%</span><span class="stat-label">On-time delivery</span></div>
+      <div><span class="stat-num">&lt;3min</span><span class="stat-label">To book a load</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <p class="eyebrow">What we haul</p>
+    <h2 class="section-title">One dispatch desk, every route.</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <span class="service-slash">/</span>
+        <h3>Road Freight</h3>
+        <p>Full and part loads across state lines, palletized or loose, with a driver assigned before you close the tab.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-slash">/</span>
+        <h3>Express Delivery</h3>
+        <p>Same-day and next-day runs for packages that can't sit in a queue. Priority lane, priority driver.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-slash">/</span>
+        <h3>Warehousing</h3>
+        <p>Short and long-term storage with inventory you can check without calling anyone.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-slash">/</span>
+        <h3>Last-Mile</h3>
+        <p>Door-to-door drop-off for the final stretch, with live status right up to signature.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how" id="how">
+  <div class="section-inner">
+    <p class="eyebrow">The process</p>
+    <h2 class="section-title">Three steps. No waiting on hold.</h2>
+    <div class="how-steps">
+      <div class="how-step">
+        <span class="how-num">01</span>
+        <h3>Fill the Order</h3>
+        <p>Route, package, contact — a short form that takes about three minutes.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">02</span>
+        <h3>We confirm & assign</h3>
+        <p>Your order lands straight on our dispatch desk and gets a driver and a tracking number.</p>
+      </div>
+      <div class="how-step">
+        <span class="how-num">03</span>
+        <h3>You track it home</h3>
+        <p>Follow your order with your tracking number until it's signed for.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORDER / BOOKING FORM ============ -->
+<section class="book" id="book">
+  <div class="section-inner">
+    <p class="eyebrow">Get a tracking number in minutes</p>
+    <h2 class="section-title">Place order </h2>
+
+    <div class="manifest" id="manifest">
+
+      <!-- progress -->
+      <div class="manifest-progress" id="manifestProgress">
+        <div class="progress-step active" data-step="1">
+          <span class="progress-slash">/</span><span class="progress-label">Route</span>
+        </div>
+        <div class="progress-step" data-step="2">
+          <span class="progress-slash">/</span><span class="progress-label">Dispatch</span>
+        </div>
+        <div class="progress-step" data-step="3">
+          <span class="progress-slash">/</span><span class="progress-label">Contact</span>
+        </div>
+        <div class="progress-step" data-step="4">
+          <span class="progress-slash">/</span><span class="progress-label">Review</span>
+        </div>
+      </div>
+
+      <form id="orderForm" novalidate>
+
+        <!-- STEP 1: ROUTE -->
+        <fieldset class="form-step active" data-step="1">
+          <legend>Where is it going?</legend>
+          <div class="field-row">
+            <label>
+              Pickup address
+              <input type="text" name="pickup" placeholder="Street, city, state" required>
+            </label>
+            <label>
+              Delivery address
+              <input type="text" name="delivery" placeholder="Street, city, state" required>
+            </label>
+          </div>
+          <div class="field-row">
+            <label>
+              Preferred pickup date
+              <input type="date" name="pickupDate" required>
+            </label>
+            <label>
+              Service level
+              <select name="serviceLevel" required>
+                <option value="">Choose one</option>
+                <option value="Standard">Standard (2–5 days)</option>
+                <option value="Express">Express (next day)</option>
+                <option value="Same-day">Same-day</option>
+              </select>
+            </label>
+          </div>
+          <div class="step-actions">
+            <span></span>
+            <button type="button" class="btn btn-primary btn-next">Next</button>
+          </div>
+        </fieldset>
+
+        <!-- STEP 2: CARGO -->
+        <fieldset class="form-step" data-step="2">
+          <legend>Content of package?</legend>
+          <label class="field-full">
+            Package description
+            <textarea name="description" rows="3" placeholder="What's in the shipment?" required></textarea>
+          </label>
+          <div class="field-row">
+            <label>
+              Weight (kg)
+              <input type="number" name="weight" min="0" step="0.1" placeholder="e.g. 250" required>
+            </label>
+            <label>
+              Quantity of packages
+              <input type="number" name="quantity" min="1" step="1" placeholder="e.g. 4" required>
+            </label>
+          </div>
+          <label class="field-full">
+            Dimensions (L x W x H, cm) — optional
+            <input type="text" name="dimensions" placeholder="e.g. 120 x 80 x 100">
+          </label>
+          <div class="checkbox-row">
+            <label class="checkbox"><input type="checkbox" name="handling" value="Fragile"> Fragile</label>
+            <label class="checkbox"><input type="checkbox" name="handling" value="Refrigerated"> Refrigerated</label>
+            <label class="checkbox"><input type="checkbox" name="handling" value="Oversized"> Oversized</label>
+            <label class="checkbox"><input type="checkbox" name="handling" value="Hazardous"> Hazardous materials</label>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost btn-back">Back</button>
+            <button type="button" class="btn btn-primary btn-next">Next: Contact</button>
+          </div>
+        </fieldset>
+
+        <!-- STEP 3: CONTACT -->
+        <fieldset class="form-step" data-step="3">
+          <legend>Contact card</legend>
+          <div class="field-row">
+            <label>
+              Full name
+              <input type="text" name="fullName" placeholder="Your name" required>
+            </label>
+            <label>
+              Sender phone number
+              <input type="tel" name="phone" placeholder="+234..."required>
+            </label>
+          </div>
+          <div class="field-row">
+            <label>
+              Reciver phone number
+              <input type="tel" name="phone" placeholder="+234..." required>
+            </label>
+            <label>
+              Email address
+              <input type="email" name="email" placeholder="you@email.com" required>
+            </label>
+          </div>
+          <label class="field-full">
+            Anything else we should know? (optional)
+            <textarea name="notes" rows="2" placeholder="Gate codes, timing constraints, contact on-site..."></textarea>
+          </label>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost btn-back">Back</button>
+            <button type="button" class="btn btn-primary btn-next">Next: Review</button>
+          </div>
+        </fieldset>
+
+        <!-- STEP 4: REVIEW -->
+        <fieldset class="form-step" data-step="4">
+          <legend>Review your order</legend>
+          <div class="review-grid" id="reviewGrid"><!-- populated by JS --></div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost btn-back">Back</button>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-text">Submit order</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+        </fieldset>
+
+      </form>
+
+      <!-- CONFIRMATION -->
+      <div class="confirmation" id="confirmation">
+        <span class="confirmation-slash">///</span>
+        <h3>Order booked.</h3>
+        <p>Your tracking number:</p>
+        <p class="tracking-number" id="trackingNumber">PZ-000000</p>
+        <p class="confirmation-note">A confirmation has been sent to your email, and our dispatch desk already has the order. Save this number to track your shipment.</p>
+        <button type="button" class="btn btn-ghost" id="bookAnother">Book another order</button>
+      </div>
+
+      <div class="form-error" id="formError" role="alert"></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRACK ============ -->
+<section class="track" id="track">
+  <div class="section-inner track-inner">
+    <div>
+      <p class="eyebrow">Already booked?</p>
+      <h2 class="section-title">Track your order</h2>
+      <p class="track-copy">Enter the tracking number from your confirmation email and we'll tell you where things stand. Live status is coming to this page — for now, our dispatch desk can pull it up instantly.</p>
+    </div>
+    <form class="track-form" id="trackForm">
+      <input type="text" placeholder="PZ-000000" id="trackInput" required>
+      <button type="submit" class="btn btn-primary">Check status</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <img src="assets/logo.jpg" alt="PZ Logistics" class="footer-logo">
+    <div class="footer-cols">
+      <div>
+        <h4>Dispatch desk</h4>
+        <p>Available 24/7 for placing orders</p>
+        <p>pzlogistics.ng@gmailcom</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <p><a href="#services">Services</a></p>
+        <p><a href="#how">How it works</a></p>
+        <p><a href="#book">Place order</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> PZ Logistics. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
